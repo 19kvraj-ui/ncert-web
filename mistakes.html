@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Mistakes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Mistake Review</h2>
+<div id="box"></div>
+
+<script>
+let m=JSON.parse(localStorage.getItem("mistakes"))||[];
+let b=document.getElementById("box");
+if(m.length===0) b.innerHTML="No mistakes 🎉";
+m.forEach(x=>{
+b.innerHTML+=`${x.question}<br>Why: ${x.why}<hr>`;
+});
+</script>
+
+</body>
+</html>

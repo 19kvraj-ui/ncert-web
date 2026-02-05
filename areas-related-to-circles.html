@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Chapter Title – Class 10</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<!-- Translate -->
+<div id="google_translate_element"></div>
+
+<header>
+<h1>📘 Chapter Title</h1>
+<p>Class 10 | Subject Name</p>
+</header>
+
+<nav class="breadcrumb">
+<a href="../index.html">Home</a> >
+<a href="../maths.html">Maths</a> >
+Chapter Title
+</nav>
+
+<!-- ================= CONTENT SECTIONS ================= -->
+
+<section>
+<h2>1️⃣ Introduction</h2>
+<p>
+<!-- ✍️ Add your introduction content here -->
+</p>
+</section>
+
+<section>
+<h2>2️⃣ Key Concepts</h2>
+<ul>
+<!-- ✍️ Add key points -->
+<li></li>
+<li></li>
+</ul>
+</section>
+
+<section>
+<h2>3️⃣ Examples</h2>
+<p>
+<!-- ✍️ Worked examples -->
+</p>
+</section>
+
+<section>
+<h2>4️⃣ Important Formulas</h2>
+<ul>
+<!-- ✍️ Formulas -->
+<li></li>
+</ul>
+</section>
+
+<section>
+<h2>5️⃣ Exam Notes</h2>
+<p>
+<!-- ✍️ Exam-oriented notes -->
+</p>
+</section>
+
+<!-- ================= LIKE / DISLIKE ================= -->
+
+<section class="reaction-box">
+<h3>Did you find this chapter helpful?</h3>
+
+<button onclick="like()">👍 Like</button>
+<span id="likeCount">0</span>
+
+<button onclick="dislike()">👎 Dislike</button>
+<span id="dislikeCount">0</span>
+</section>
+
+<!-- ================= COMMENTS ================= -->
+
+<section class="comment-box">
+<h3>💬 Comments</h3>
+
+<textarea id="commentInput" placeholder="Write your comment here..."></textarea>
+<br>
+<button onclick="addComment()">Post Comment</button>
+
+<div id="commentList"></div>
+</section>
+
+<!-- ================= SAVE PROGRESS ================= -->
+<section>
+<button onclick="saveChapter('chapters/chapter-template.html')">
+Save & Exit
+</button>
+</section>
+
+<script src="../script.js"></script>
+
+<!-- Google Translate -->
+<script>
+function googleTranslateElementInit() {
+new google.translate.TranslateElement(
+{ pageLanguage:'en', includedLanguages:'en,ta,hi' },
+'google_translate_element'
+);
+}
+</script>
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+<!-- Chapter Interaction Script -->
+<script src="../chapter.js"></script>
+
+</body>
+</html>

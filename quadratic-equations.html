@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Quadratic Equations</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="google_translate_element"></div>
+
+<h2>Quadratic Equations</h2>
+
+<p id="q"></p>
+<button onclick="checkMCQ(0)">1</button>
+<button onclick="checkMCQ(1)">2</button>
+<button onclick="checkMCQ(2)">3</button>
+<button onclick="checkMCQ(3)">4</button>
+<p id="res"></p>
+
+<h3>Self Test</h3>
+<button onclick="showAnswer()">Reveal</button>
+<p id="ans" style="display:none">(x+5)(x+2)</p>
+
+<button onclick="saveChapter('chapter.html')">Save & Exit</button>
+
+<script src="script.js"></script>
+
+<script>
+function googleTranslateElementInit(){
+new google.translate.TranslateElement(
+{pageLanguage:'en',includedLanguages:'en,ta,hi'},
+'google_translate_element');
+}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+</body>
+</html>

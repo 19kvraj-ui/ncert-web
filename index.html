@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>NCERT Class 10 – Smart Study</title>
+<link rel="stylesheet" href="style.css">
+<!-- 🌐 Translate Option -->
+<div class="translate-box">
+<span>🌐 Translate:</span>
+<select onchange="changeLanguage(this.value)">
+<option value="">Select</option>
+<option value="en">English</option>
+<option value="ta">Tamil</option>
+<option value="hi">Hindi</option>
+<!-- 🌐 Translate -->
+<div id="google_translate_element" class="translate-box"></div>
+
+</select>
+</div>
+
+</head>
+<body>
+
+<!-- Auto Translate -->
+<div id="google_translate_element"></div>
+
+<header class="hero">
+<h1>Study Smart. One Step at a Time.</h1>
+<button class="primary" onclick="continueStudy()">▶ Continue Last Chapter</button>
+</header>
+
+<section class="subjects">
+  <div class="card" onclick="location.href='maths.html'">📘 Maths</div>
+  <div class="card" onclick="location.href='science.html'">🔬 Science</div>
+  <div class="card" onclick="location.href='social.html'">🌍 Social Science</div>
+  <div class="card" onclick="location.href='english.html'">📕 English</div>
+</section>
+<h3>Quiz Progress</h3>
+<p id="quizProgress">0% completed</p>
+
+<!-- TOOLS ROW -->
+<section class="tools">
+
+<!-- ⏱ Study Timer -->
+<div class="tool-box">
+  <h3>⏱ Study Timer</h3>
+  <p id="timer">25:00</p>
+  <button onclick="startTimer()">Start</button>
+  <button onclick="resetTimer()">Reset</button>
+  <p id="motivation"></p>
+</div>>
+
+<!-- 📱 MOBILE QUIZ CARD -->
+<section class="quiz-card">
+  <button class="quiz-btn" onclick="location.href='quiz-subjects.html'">
+    🧠 Start Quiz
+  </button>
+</section>
+
+
+<!-- PROGRESS -->
+<section class="progress-box">
+<h3>📊 Overall Progress</h3>
+<div class="bar">
+<div id="progressFill"></div>
+</div>
+<p id="progressText">0% completed</p>
+</section>
+
+<!-- MOTIVATION -->
+<p class="quote" id="dailyQuote"></p>
+
+<script src="script.js"></script>
+
+<!-- Quotes -->
+<script>
+let quotes=[
+"One chapter today is success.",
+"Consistency beats talent.",
+"Slow progress is still progress."
+];
+dailyQuote.innerText=quotes[Math.floor(Math.random()*quotes.length)];
+</script>
+
+<!-- Google Translate -->
+<script>
+function googleTranslateElementInit(){
+new google.translate.TranslateElement(
+{pageLanguage:'en',includedLanguages:'en,ta,hi'},
+'google_translate_element');
+}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<!-- 🧠 QUIZ BUTTON -->
+<section style="text-align:center; margin:20px;">
+  <button onclick="location.href='quiz-subjects.html'"
+    style="padding:15px 25px;font-size:18px;">
+    🧠 Quiz
+  </button>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

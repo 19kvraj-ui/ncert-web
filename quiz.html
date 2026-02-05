@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Quiz</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 id="title">Quiz</h2>
+<!-- ⏱ Quiz Timer -->
+<p style="font-size:18px;">
+  ⏱ Time Left: <span id="quizTimer">01:00</span>
+</p>
+
+<p id="q">What is the degree of a quadratic equation?</p>
+
+<ul>
+  <li>A. 1</li>
+  <li>B. 2</li>
+  <li>C. 3</li>
+  <li>D. 4</li>
+</ul>
+
+<button onclick="showAnswer()">Show Answer</button>
+<p id="ans" style="display:none;">✅ Answer: 2</p>
+
+<br><br>
+<button onclick="finishQuiz()">Finish Quiz</button>
+
+<script src="script.js"></script>
+</body>
+</html>
